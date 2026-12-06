@@ -1,6 +1,6 @@
 <img src="./assets/ink-tech-ai-header-final-1200.png" width="100%" alt="Kitho Lee. An ink-wash mountain landscape." />
 
-**Jiehao Li** · Macau University of Science and Technology · [中文版](./README.zh-CN.md)
+**Jiehao Li** · Macau University of Science and Technology
 
 I'm an undergraduate working on statistical learning theory and probabilistic forecasting. I also build tools for inspecting how models handle language and visual detail.
 
@@ -24,11 +24,11 @@ I'm an undergraduate working on statistical learning theory and probabilistic fo
 ### Embedding Microscope
 
 <picture>
-  <source media="(max-width: 820px)" srcset="./assets/retrieval-en-compact.png" />
-  <img src="./assets/retrieval-en-wide.png" width="100%" alt="Rephrasing the same Chinese question changes the rank of the relevant passage from first to second for MiniLM. E5 ranks it first both times." />
+  <source media="(max-width: 820px)" srcset="./assets/retrieval-case-compact.png" />
+  <img src="./assets/retrieval-case-wide.png" width="100%" alt="Rephrasing the same Chinese question changes the rank of the relevant passage from first to second for MiniLM. E5 ranks it first both times." />
 </picture>
 
-Both questions ask who lent money to Li Ming. In this three-passage experiment, the rewrite made MiniLM prefer a passage in which Li Ming was the lender. E5 still found the passage in which he was the borrower. The browser lab lets you inspect both rankings, try your own examples, and turn a reviewed failure into a regression test.
+The questions above are English translations. In the original three-passage Chinese experiment, the rewrite made MiniLM prefer a passage in which Li Ming was the lender. E5 still found the passage in which he was the borrower. The browser lab lets you inspect both rankings, try your own examples, and turn a reviewed failure into a regression test.
 
 **[Open the browser lab](https://kitho-lee.github.io/embedding-microscope/)** · [Inspect the experiment](https://github.com/Kitho-Lee/embedding-microscope#one-experiment-one-visible-failure)
 

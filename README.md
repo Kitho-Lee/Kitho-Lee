@@ -6,27 +6,31 @@ I'm an undergraduate working on statistical learning theory and probabilistic fo
 
 ## Theoretical research
 
+<p>
 <picture>
   <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="./assets/theory-en-compact-dark.png" />
   <source media="(max-width: 820px)" srcset="./assets/theory-en-compact-light.png" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/theory-en-wide-dark.png" />
   <img src="./assets/theory-en-wide-light.png" width="100%" alt="Three research sketches. Several bets share a plane. A cap on sample weights leaves a target mean outside the shaded triangle. Two ways of pairing the same endpoints produce different forecast paths." />
 </picture>
+</p>
 
-**Sequential inference.** As observations arrive, a mean test accumulates evidence along chosen betting directions. How many directions can tests at several null radii share? How much pilot data does it take for one more direction to improve the test?
+**Sequential inference.** How many betting directions can sequential mean tests share across different null radii? I study how much pilot data it takes for an additional direction to improve the evidence a test collects.
 
-**The geometry of reweighting.** Which target means can we reach by changing the weights on a fixed sample? In the reweighting sketch, three observations form a triangle. If each gets at most half the total weight, only the shaded region is reachable. The cross marks a target beyond that limit.
+**The geometry of reweighting.** Which means can a fixed sample represent? In the sketch, each of three observations gets at most half the total weight. Their weighted mean must lie in the shaded triangle. The target marked × is out of reach.
 
-**Probabilistic forecasting.** Two forecasts can agree at every individual time step and still imply different paths. I study which features of those paths can be repaired while preserving the mean forecast, and how much variation remains available after a repair.
+**Probabilistic forecasting.** Two forecasts can agree at each time step yet trace different paths. Which features of those paths can we repair while preserving the mean forecast, and how much variation remains after repair?
 
 ## Selected projects
 
 ### Embedding Microscope
 
+<p>
 <picture>
   <source media="(max-width: 820px)" srcset="./assets/retrieval-case-compact.png" />
   <img src="./assets/retrieval-case-wide.png" width="100%" alt="Rephrasing the same Chinese question changes the rank of the relevant passage from first to second for MiniLM. E5 ranks it first both times." />
 </picture>
+</p>
 
 The questions above are English translations. In the original three-passage Chinese experiment, the rewrite made MiniLM prefer a passage in which Li Ming was the lender. E5 still found the passage in which he was the borrower. The browser lab lets you inspect both rankings, try your own examples, and turn a reviewed failure into a regression test.
 

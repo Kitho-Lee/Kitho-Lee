@@ -1,4 +1,4 @@
-// Render the GitHub profile from profile.html with Node.js and Playwright.
+// Rebuild the earlier image edition from profile.html with Node.js and Playwright.
 const { chromium } = require('playwright');
 const fs = require('node:fs/promises');
 const path = require('node:path');
@@ -64,7 +64,7 @@ async function render() {
       // Keep adjoining image links on the same line. A whitespace node would wrap a half-width link.
       rows.push('<div>' + anchor + group.bands.map(b => picture(b, group.actions)).join('') + '</div>');
     }
-    await fs.writeFile(path.join(root, 'README.md'), rows.join('\n') + '\n');
+    await fs.writeFile(path.join(root, 'PROFILE-IMAGE.md'), rows.join('\n') + '\n');
 
     const transcript = await page.locator('main').evaluate(main => {
       const parts = [];

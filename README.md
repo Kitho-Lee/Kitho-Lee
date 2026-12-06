@@ -1,9 +1,41 @@
-<div><img align="top" width="100%" src="./assets/ink-tech-ai-header-final-1200.png" alt="Kitho Lee. An ink-wash mountain landscape." /></div>
-<div><a href="./PROFILE.md"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/introduction-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/introduction-medium.png" /><img align="top" width="100%" src="./assets/folio/introduction-wide.png" alt="Jiehao Li, Macau University of Science and Technology. Undergraduate researcher in statistical learning theory and probabilistic forecasting. Read the full profile as text." /></picture></a></div>
-<div><a name="current-research"></a><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/theory-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/theory-medium.png" /><img align="top" width="100%" src="./assets/folio/theory-wide.png" alt="Current research in statistical learning theory. Three illustrated questions concern shared betting directions, the means reachable under a weight cap, and dependence across forecast time steps." /></picture></div>
-<div><a name="detail-drift"></a><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/detail-drift-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/detail-drift-medium.png" /><img align="top" width="100%" src="./assets/folio/detail-drift-wide.png" alt="Detail Drift studies product fidelity in generated video. In an observed case, a repair changed CAR CUP to CARI CUP. Two controlled studies examine returning package print and which object receives a local edit." /></picture></div>
-<div><a href="https://github.com/Kitho-Lee/detail-drift"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/research-link-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/research-link-medium.png" /><img align="top" width="50%" src="./assets/folio/research-link-wide.png" alt="Explore Detail Drift" /></picture></a><a href="https://github.com/Kitho-Lee/detail-drift/blob/main/docs/BEIE-Progress-Report.pdf"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/report-link-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/report-link-medium.png" /><img align="top" width="50%" src="./assets/folio/report-link-wide.png" alt="Progress report" /></picture></a></div>
-<div><a name="selected-projects"></a><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/embedding-microscope-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/embedding-microscope-medium.png" /><img align="top" width="100%" src="./assets/folio/embedding-microscope-wide.png" alt="Embedding Microscope. In a three-passage Chinese retrieval experiment, E5 kept the relevant passage first after a paraphrase. For MiniLM it moved from first to second." /></picture></div>
-<div><a href="https://kitho-lee.github.io/embedding-microscope/"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/lab-link-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/lab-link-medium.png" /><img align="top" width="50%" src="./assets/folio/lab-link-wide.png" alt="Open the browser lab" /></picture></a><a href="https://github.com/Kitho-Lee/embedding-microscope#one-experiment-one-visible-failure"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/experiment-link-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/experiment-link-medium.png" /><img align="top" width="50%" src="./assets/folio/experiment-link-wide.png" alt="Inspect the experiment" /></picture></a></div>
-<div><a name="beyond-the-timetable"></a><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/beyond-the-timetable-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/beyond-the-timetable-medium.png" /><img align="top" width="100%" src="./assets/folio/beyond-the-timetable-wide.png" alt="Beyond the Timetable, a faculty onboarding simulation by HRM D1 Group 12. Maya has a teaching clinic at 14:00 and lesson preparation until 17:00. Try rescheduling the chair’s meeting." /></picture></div>
-<div><a href="https://kitho-lee.github.io/beyond-the-timetable/#timetable"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/timetable-link-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/timetable-link-medium.png" /><img align="top" width="50%" src="./assets/folio/timetable-link-wide.png" alt="Try the timetable" /></picture></a><a href="https://github.com/Kitho-Lee/beyond-the-timetable#design-case-study"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 810px)" srcset="./assets/folio/case-study-link-compact.png" /><source media="(max-width: 1140px)" srcset="./assets/folio/case-study-link-medium.png" /><img align="top" width="50%" src="./assets/folio/case-study-link-wide.png" alt="Read the case study" /></picture></a></div>
+<img src="./assets/ink-tech-ai-header-final-1200.png" width="100%" alt="Kitho Lee. An ink-wash mountain landscape." />
+
+**Jiehao Li** · Undergraduate at Macau University of Science and Technology
+
+I study sequential inference and probabilistic forecasting. With my team, I also investigate the details that go missing in generated video.
+
+**[Visit my research homepage →](https://kitho-lee.github.io/Kitho-Lee/)**
+
+## Current research
+
+### Statistical learning theory
+
+- **Sequential inference.** How many betting directions can a family of sequential mean tests share? I study how much pilot data it takes for one more direction to improve the evidence a test collects.
+- **Bounded reweighting.** Changing the weights on a fixed sample can move its mean only so far. I study how to tell when a target lies beyond that limit. [Explore the interactive figure](https://kitho-lee.github.io/Kitho-Lee/#research).
+- **Forecast trajectories.** Two forecasts can agree at every individual time step and still trace different paths. Which aspects of a path can we repair while preserving the mean forecast?
+
+### Detail Drift
+
+In one of our generated product videos, a repair changed a correct label from **CAR CUP** to **CARI CUP**. Two questions guide our research. When a package reappears after an occlusion, can we verify its print? When two objects cross, can we tell which one received an edit?
+
+Our team has completed controlled studies on both questions. Next we want to measure how much work it takes to deliver a clip that passes those checks.
+
+[Explore the research](https://github.com/Kitho-Lee/detail-drift) · [Read the progress report](https://github.com/Kitho-Lee/detail-drift/blob/main/docs/BEIE-Progress-Report.pdf)
+
+## Selected projects
+
+### Embedding Microscope
+
+“Who did Li Ming borrow from?” and “Who lent money to Li Ming?” ask for the same person. In the original three-passage Chinese experiment, MiniLM dropped the correct passage from first to second after the paraphrase. E5 kept it first.
+
+The browser lab lets you compare the rankings, try your own examples, and turn reviewed failures into regression tests.
+
+[Open the lab](https://kitho-lee.github.io/embedding-microscope/) · [Inspect the experiment](https://github.com/Kitho-Lee/embedding-microscope#one-experiment-one-visible-failure)
+
+### Beyond the Timetable
+
+Could the department chair book Wednesday at two? In this faculty onboarding simulation, Maya's teaching calendar shows an opening. Her working plan reveals a teaching clinic from 14:00 to 14:15 and lesson preparation until 17:00. Try moving the meeting to Tuesday and keeping the protected block in her first-week plan.
+
+Developed with HRM D1 Group 12 for a proposed faculty orientation.
+
+[Try the timetable](https://kitho-lee.github.io/beyond-the-timetable/#timetable) · [Read the design case study](https://github.com/Kitho-Lee/beyond-the-timetable#design-case-study)

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6eee6">
+<title>Jiehao Li — Research and selected projects</title>
+<style>
+@font-face{font-family:'DM Sans';src:url('assets/dm-sans.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:'Instrument Serif';src:url('assets/instrument-serif.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Instrument Serif';src:url('assets/instrument-serif-italic.woff2') format('woff2');font-style:italic;font-weight:400;font-display:swap}
+:root{--paper:#f6eee6;--ink:#302427;--muted:#624e52;--wine:#71394b;--rule:#c8b3ad;--soft:#e7d5cf;--body:"DM Sans",Arial,sans-serif;--display:"Instrument Serif",Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);-webkit-font-smoothing:antialiased}::selection{background:#dfb3bc;color:#2b1e23}figure,p,h1,h2,h3,h4,dl,dd{margin:0}h1,h2,h3,h4{font-family:var(--display);font-weight:400;line-height:1.04;letter-spacing:-.025em;text-wrap:balance}a{color:var(--wine);text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:#4e2535}a:focus-visible,input:focus-visible{outline:2px solid var(--wine);outline-offset:5px}a, input{touch-action:manipulation}.skip{position:absolute;left:12px;top:-100px;background:var(--paper);padding:8px 13px;z-index:5}.skip:focus{top:12px}.mast{background:#fff;border-bottom:1px solid var(--rule)}.mast img{display:block;width:100%;max-width:1190px;height:auto;margin:auto}.page{width:min(1120px,calc(100% - 96px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:14px}.affil{color:var(--muted)}.nav nav,.links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}.nav a{text-decoration:none;color:var(--ink)}.nav a:hover{text-decoration:underline;color:var(--wine)}.arrow{font-family:Arial,sans-serif;font-weight:400;font-size:.92em}.intro{display:grid;grid-template-columns:1fr 1.22fr;gap:7%;align-items:center;padding:56px 0 59px}.intro h1{font-size:clamp(76px,8.35vw,115px);line-height:.93;letter-spacing:-.06em}.intro .role{font-size:17px;color:var(--wine);margin-top:11px}.intro .lead{font-family:var(--display);font-size:clamp(28px,3.1vw,40px);line-height:1.13;letter-spacing:-.014em;max-width:31ch}.section{border-top:1px solid var(--ink);padding:23px 0 45px}.sectionhead{display:flex;align-items:baseline;gap:22px;justify-content:space-between;margin-bottom:27px}.sectionhead h2{font-size:clamp(43px,5.2vw,66px)}.quiet{font-size:14px;color:var(--muted)}.research{display:grid;grid-template-columns:1.06fr 1fr;gap:7%;align-items:start}.research h3,.case h3,.project h3{font-size:clamp(30px,3.3vw,44px);margin-bottom:17px}.topics>div{border-top:1px solid var(--rule);padding:13px 0 15px}.topics dt{font-size:19px;font-weight:600;margin-bottom:3px}.topics dd{color:var(--muted);font-size:16px;max-width:51ch}.figure{padding:19px 24px 18px;border:1px solid var(--rule);background:linear-gradient(150deg,#f1e3dd,#f6eee6 82%)}.figure h4{font-size:32px}.figure .sub{color:var(--muted);font-size:14px;margin:4px 0 8px}.diagram{display:block;width:100%;height:clamp(145px,15vw,207px);margin:4px auto 8px;overflow:visible}.control{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;border-top:1px solid var(--rule);padding-top:10px}.control output{font-size:19px;color:var(--wine);font-weight:600;font-variant-numeric:tabular-nums}.figure input{display:block;width:100%;height:24px;margin:2px 0 3px;accent-color:var(--wine);cursor:pointer}.figure figcaption{font-size:14px;color:var(--muted);line-height:1.4}.figure strong{color:var(--ink)}.case{margin-top:32px;border-top:1px solid var(--rule);padding-top:26px;display:grid;grid-template-columns:1.06fr 1fr;gap:7%;align-items:center}.case article p,.project p{color:var(--muted);font-size:16px;max-width:54ch}.case h3{margin-bottom:8px}.case p+p{margin-top:8px}.links{margin-top:15px;font-size:15px;font-weight:600;gap:7px 20px}.links a{display:inline-flex;align-items:baseline;gap:.32em}.label-study{padding:8px 0 8px 25px;border-left:1px solid var(--rule)}.label-study div{display:flex;align-items:baseline;justify-content:space-between;gap:14px}.label-study div+div{border-top:1px solid var(--rule);margin-top:6px;padding-top:6px}.label-study small{font-size:14px;color:var(--muted)}.label-study .print{font:clamp(36px,4.2vw,59px)/1.12 var(--display);white-space:nowrap;letter-spacing:.035em}.print mark{color:var(--wine);background:#e7cbd0;text-decoration:underline;text-underline-offset:.09em}.label-study figcaption{color:var(--muted);font-size:14px;line-height:1.4;margin-top:11px}.projects{display:grid;grid-template-columns:1fr 1fr;gap:0}.project:first-child{padding-right:7%}.project+.project{padding-left:7%;border-left:1px solid var(--rule)}.project h3{margin-bottom:8px}.project .tag{font-style:italic;font-family:var(--display);font-size:23px;color:var(--wine);margin-bottom:14px}.artifact{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:13px 0;margin:16px 0}.artifact .question{font:26px/1.15 var(--display);margin:7px 0 12px;color:var(--ink)}.metric{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}.metric caption{text-align:left;font-size:13px;color:var(--muted);margin-bottom:3px}.metric th,.metric td{text-align:right;padding:2px 2px 2px 0}.metric th:first-child,.metric td:first-child{text-align:left}.metric th{font-weight:500;color:var(--muted)}.metric td:last-child{font-weight:600;color:var(--wine)}.agenda .slot{display:grid;grid-template-columns:110px 1fr;align-items:baseline;gap:10px;padding:7px 0}.slot time{color:var(--wine);font-size:15px;font-variant-numeric:tabular-nums}.slot span{font:24px/1.15 var(--display)}.agenda .slot+.slot{border-top:1px solid var(--soft)}.project .credit{font-size:14px;margin-top:10px}.end{border-top:1px solid var(--ink);display:flex;align-items:center;justify-content:space-between;padding:18px 0 25px;font-size:14px;color:var(--muted)}.end a{color:var(--ink)}
+@media(max-width:830px){.page{width:calc(100% - 52px)}.intro{gap:5%;padding:38px 0 43px}.research,.case{gap:4%}.figure{padding:14px 15px}.label-study{padding-left:15px}.nav nav{gap:15px}.projects .project:first-child{padding-right:5%}.projects .project+.project{padding-left:5%}.agenda .slot{grid-template-columns:90px 1fr}.intro h1{font-size:75px}}
+@media(max-width:650px){.page{width:calc(100% - 36px)}.nav{align-items:flex-start;flex-direction:column;gap:8px;padding:11px 0;font-size:13px}.nav nav a{padding:3px 0}.intro,.research,.case,.projects{grid-template-columns:1fr}.intro{gap:17px;padding:29px 0 33px}.intro h1{font-size:70px}.intro .role{font-size:15px;margin-top:6px}.intro .lead{font-size:29px;max-width:35ch}.section{padding:16px 0 29px}.sectionhead{margin-bottom:20px}.sectionhead h2{font-size:44px}.research h3,.case h3,.project h3{font-size:34px}.research{gap:16px}.topics>div{padding:11px 0}.figure{margin:0}.diagram{height:170px}.case{gap:19px;margin-top:25px;padding-top:20px}.label-study{padding:0 0 0 14px}.section .project,.section .project:first-child,.section .project+.project{padding:0;border-left:0}.section .project+.project{margin-top:28px;padding-top:23px;border-top:1px solid var(--rule)}.links{gap:8px 15px}.links a{padding:3px 0}.project .tag{margin-bottom:8px}.end{padding-bottom:20px}.figure h4{font-size:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;color:black}.page{width:96%}.nav,.skip,.end a{display:none}.mast img{max-height:170px;object-fit:contain}.intro{padding:20px 0}.section{padding:15px 0}.sectionhead{margin-bottom:12px}.figure,.case,.project{break-inside:avoid}.links a{color:inherit}.figure input{display:none}}
+</style>
+<!-- Font licenses: assets/dmsans-license.txt and assets/instrumentserif-license.txt. -->
+</head><body id="top">
+<a class="skip" href="#main">Skip to profile</a>
+<header class="mast"><img src="assets/ink-tech-banner.png" width="1200" height="400" alt="Kitho Lee. An ink-wash mountain landscape."></header>
+<div class="page">
+<div class="nav"><span class="affil">Macau University of Science and Technology</span><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#projects">Projects</a><a href="https://github.com/Kitho-Lee">GitHub <span class="arrow" aria-hidden="true">↗</span></a></nav></div>
+<main id="main">
+<header class="intro"><div><h1>Jiehao Li</h1><p class="role">Undergraduate researcher in Macau</p></div><p class="lead">I study sequential inference and probabilistic forecasting. With my team, I also investigate the details that go missing in generated video.</p></header>
+<section id="research" class="section" aria-labelledby="research-title"><div class="sectionhead"><h2 id="research-title">Current research</h2></div>
+<div class="research"><article><h3>Statistical learning theory</h3><dl class="topics">
+<div><dt>Sequential inference</dt><dd>How many betting directions can a family of sequential mean tests share? I study how much pilot data it takes for one more direction to improve the evidence a test collects.</dd></div>
+<div><dt>Bounded reweighting</dt><dd>Changing the weights on a fixed sample can move its mean only so far. I study how to tell when a target lies beyond that limit.</dd></div>
+<div><dt>Forecast trajectories</dt><dd>Two forecasts can agree at every individual time step and still trace different paths. Which aspects of a path can we repair while preserving the mean forecast?</dd></div>
+</dl></article>
+<figure class="figure"><h4>Which means are reachable?</h4><p class="sub">Three observations, with weights that add up to one.</p>
+<svg class="diagram" viewBox="0 0 330 170" role="img" aria-labelledby="diagram-title diagram-desc"><title id="diagram-title">Reachable means under a weight cap</title><desc id="diagram-desc">The outer triangle connects three observations. The shaded region contains the reachable means. A cross marks a target that puts 70 percent of its weight on the upper observation.</desc>
+<g fill="none" stroke-linejoin="round"><path stroke="#b79f9b" stroke-width="1.4" d="M165 12 31 154H299Z"/><path id="region" d="M98 83 165 154 232 83Z" fill="#d7adb7" fill-opacity=".72" stroke="#71394b" stroke-width="2"/></g>
+<g fill="#423338"><circle cx="165" cy="12" r="3.6"/><circle cx="31" cy="154" r="3.6"/><circle cx="299" cy="154" r="3.6"/></g><path d="m161 50.6 8 8m0-8-8 8" stroke="#512837" stroke-width="2.2"/><text x="177" y="57" font-family="system-ui,sans-serif" font-size="12" fill="#513841">Target</text></svg>
+<div class="control"><label for="cap">Maximum weight per observation</label><output for="cap" id="cap-value">50%</output></div><input type="range" id="cap" min="20" max="60" value="30" step="1" aria-valuetext="50 percent"><figcaption><strong id="verdict" aria-live="polite">The target is out of reach.</strong> It requires 70% of the weight on the upper observation.</figcaption></figure></div>
+<div class="case"><article><h3>Detail Drift</h3><p>When a package reappears after an occlusion, can we verify its print? When two objects cross, can we tell which one received an edit?</p><p>Our team has completed controlled studies on both questions. Next we want to measure how much work it takes to deliver a clip that passes those checks.</p>
+<div class="links"><a href="https://github.com/Kitho-Lee/detail-drift">Explore the research <span aria-hidden="true">↗</span></a><a href="https://github.com/Kitho-Lee/detail-drift/blob/main/docs/BEIE-Progress-Report.pdf">Progress report <span aria-hidden="true">↗</span></a></div></article>
+<figure class="label-study"><div><small>Before intervention</small><span class="print">CAR CUP</span></div><div><small>After intervention</small><span class="print">CAR<mark>I</mark> CUP</span></div><figcaption>Lettering transcribed from one of our generated product videos. A repair added the underlined letter to a label that had been correct.</figcaption></figure></div></section>
+<section id="projects" class="section" aria-labelledby="projects-title"><div class="sectionhead"><h2 id="projects-title">Selected projects</h2></div>
+<div class="projects"><article class="project"><h3>Embedding Microscope</h3><p class="tag">A retrieval debugging lab</p><p>Compare two embedding models on the same passages. Inspect where their rankings diverge, then turn a reviewed failure into a regression test.</p>
+<div class="artifact"><span class="quiet">One Chinese query, rephrased · English translation</span><p class="question">“Who did Li Ming borrow from?”<br>“Who lent money to Li Ming?”</p><table class="metric"><caption>Rank of the correct passage in a three-passage experiment</caption><thead><tr><th scope="col">Model</th><th scope="col">Original</th><th scope="col">Rephrased</th></tr></thead><tbody><tr><td>E5</td><td>1</td><td>1</td></tr><tr><td>MiniLM</td><td>1</td><td>2</td></tr></tbody></table></div>
+<div class="links"><a href="https://kitho-lee.github.io/embedding-microscope/">Open the lab <span aria-hidden="true">↗</span></a><a href="https://github.com/Kitho-Lee/embedding-microscope#one-experiment-one-visible-failure">Inspect the experiment <span aria-hidden="true">↗</span></a></div></article>
+<article class="project"><h3>Beyond the Timetable</h3><p class="tag">A faculty onboarding simulation</p><p>Could the chair book Wednesday at two? Step into Maya's first week and discover what the teaching calendar leaves out. Move the meeting and keep her preparation time intact.</p>
+<div class="artifact agenda"><span class="quiet">Maya’s working plan · Wednesday</span><div class="slot"><time>14:00–14:15</time><span>Teaching clinic</span></div><div class="slot"><time>14:15–17:00</time><span>Lesson preparation</span></div></div>
+<div class="links"><a href="https://kitho-lee.github.io/beyond-the-timetable/#timetable">Try the timetable <span aria-hidden="true">↗</span></a><a href="https://github.com/Kitho-Lee/beyond-the-timetable#design-case-study">Read the case study <span aria-hidden="true">↗</span></a></div><p class="credit">Developed with HRM D1 Group 12 for a proposed faculty orientation.</p></article></div></section>
+</main><footer class="end"><span>Jiehao Li · Kitho Lee</span><a href="#top">Back to top ↑</a></footer></div>
+<script>
+(() => {
+  const control = document.querySelector('#cap');
+  const vertices = [[165,12],[31,154],[299,154]];
+  function draw() {
+    const units = Number(control.value), limit = units / 60;
+    // Intersect the simplex with each cap boundary. At a vertex two weights
+    // are either zero or at the cap, and the remaining weight makes the sum one.
+    const positions = new Map();
+    for (let free = 0; free < 3; free++) {
+      for (const first of [0, units]) for (const second of [0, units]) {
+        const rest = 60-first-second;
+        if (rest < 0 || rest > units) continue;
+        const weights = [0,0,0];
+        weights[free]=rest; weights[(free+1)%3]=first; weights[(free+2)%3]=second;
+        const point = [0,1].map(axis=>vertices.reduce((total,v,i)=>total+v[axis]*weights[i]/60,0));
+        positions.set(weights.join(','),point);
+      }
+    }
+    const pts = [...positions.values()];
+    const centre = [0,1].map(axis=>pts.reduce((total,p)=>total+p[axis],0)/pts.length);
+    pts.sort((a,b)=>Math.atan2(a[1]-centre[1],a[0]-centre[0])-Math.atan2(b[1]-centre[1],b[0]-centre[0]));
+    const path = pts.length===1 ? 'M'+(centre[0]-2)+' '+centre[1]+'a2 2 0 1 0 4 0a2 2 0 1 0 -4 0' : 'M'+pts.map(p=>p.join(' ')).join('L')+'Z';
+    document.querySelector('#region').setAttribute('d',path);
+    const percent = new Intl.NumberFormat('en',{maximumFractionDigits:1,style:'percent'}).format(limit);
+    document.querySelector('#cap-value').value=percent;
+    control.setAttribute('aria-valuetext',percent);
+    document.querySelector('#verdict').textContent=units>=42?'The target is reachable.':'The target is out of reach.';
+  }
+  control.addEventListener('input',draw);
+  draw();
+})();
+</script></body></html>

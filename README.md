@@ -1,164 +1,45 @@
-<div align="center">
-  <img src="./assets/ink-tech-ai-header-final-1200.png" width="100%" alt="Kitho Lee — AI researcher, engineer, and builder, framed by an ink-wash technological landscape" />
-</div>
+<img src="./assets/ink-tech-ai-header-final-1200.png" width="100%" alt="Kitho Lee. An ink-wash mountain landscape." />
 
-<div align="center">
-  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-07111F?style=for-the-badge&labelColor=07111F&color=22D3EE" alt="System online" />
-  <img src="https://img.shields.io/badge/NODE-MACAU-07111F?style=for-the-badge&labelColor=07111F&color=64748B" alt="Node: Macau" />
-  <img src="https://img.shields.io/badge/MODE-AI_RESEARCH-07111F?style=for-the-badge&labelColor=07111F&color=8B5CF6" alt="Mode: AI research" />
-  <a href="https://github.com/Kitho-Lee?tab=followers">
-    <img src="https://img.shields.io/github/followers/Kitho-Lee?style=for-the-badge&logo=github&label=UPLINK&color=334155&labelColor=07111F" alt="GitHub followers" />
-  </a>
-</div>
+**Jiehao Li** · Macau University of Science and Technology · [中文版](./README.zh-CN.md)
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=860&lines=%24+initializing+intelligent+systems...;%24+research+%C3%97+engineering+%C3%97+real-world+deployment;%24+current_status%3A+building+what+comes+next_" alt="Animated research terminal introduction" />
-</div>
+I'm an undergraduate working on statistical learning theory and probabilistic forecasting. I also build tools for inspecting how models handle language and visual detail.
 
-<br />
+## Theoretical research
 
-## 01 // SYSTEM PROFILE
+<picture>
+  <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="./assets/theory-en-compact-dark.png" />
+  <source media="(max-width: 820px)" srcset="./assets/theory-en-compact-light.png" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/theory-en-wide-dark.png" />
+  <img src="./assets/theory-en-wide-light.png" width="100%" alt="Three research sketches. Several bets share a plane. A cap on sample weights leaves a target mean outside the shaded triangle. Two ways of pairing the same endpoints produce different forecast paths." />
+</picture>
 
-```text
-$ whoami
-  Jiehao Li / Kitho Lee
+**Sequential inference.** As observations arrive, a mean test accumulates evidence along chosen betting directions. How many directions can tests at several null radii share? How much pilot data does it take for one more direction to improve the test?
 
-$ system.status --verbose
-  affiliation : Macau University of Science and Technology
-  location    : Macau
-  focus       : Artificial Intelligence
-  mode        : Research × Engineering × Building
-  objective   : Intelligent systems that work beyond the lab
-```
+**The geometry of reweighting.** Which target means can we reach by changing the weights on a fixed sample? In the reweighting sketch, three observations form a triangle. If each gets at most half the total weight, only the shaded region is reachable. The cross marks a target beyond that limit.
 
-Hi, I'm **Jiehao Li — Kitho Lee online.**
+**Probabilistic forecasting.** Two forecasts can agree at every individual time step and still imply different paths. I study which features of those paths can be repaired while preserving the mean forecast, and how much variation remains available after a repair.
 
-I'm an undergraduate student at **Macau University of Science and Technology**, building intelligent systems that connect algorithms with real-world applications.
+## Selected projects
 
-My work lives where **artificial intelligence, signal processing, optimization, and engineering systems** converge. I move between theory and implementation: understanding the structure behind data, designing learning systems around it, and turning research ideas into technology that survives outside the lab.
+### Embedding Microscope
 
-## 02 // RESEARCH VECTORS
+<picture>
+  <source media="(max-width: 820px)" srcset="./assets/retrieval-en-compact.png" />
+  <img src="./assets/retrieval-en-wide.png" width="100%" alt="Rephrasing the same Chinese question changes the rank of the relevant passage from first to second for MiniLM. E5 ranks it first both times." />
+</picture>
 
-| VECTOR | DOMAIN | SIGNAL |
-|:--:|---|---|
-| `AI.01` | **Artificial Intelligence & Machine Learning** | Robust, practical learning systems |
-| `TS.02` | **Time Series & Representation Learning** | Preserving meaningful temporal structure |
-| `RL.03` | **Reinforcement Learning** | Decision-making under complex dynamics |
-| `NET.04` | **Intelligent Networking** | AI-native wireless access and allocation |
-| `GEN.05` | **Generative AI** | Controllable, temporally coherent video |
-| `AUTO.06` | **Embodied & Autonomous AI** | Perception → reasoning → physical action |
+Both questions ask who lent money to Li Ming. In this three-passage experiment, the rewrite made MiniLM prefer a passage in which Li Ming was the lender. E5 still found the passage in which he was the borrower. The browser lab lets you inspect both rankings, try your own examples, and turn a reviewed failure into a regression test.
 
-## 03 // ACTIVE MODULES
+**[Open the browser lab](https://kitho-lee.github.io/embedding-microscope/)** · [Inspect the experiment](https://github.com/Kitho-Lee/embedding-microscope#one-experiment-one-visible-failure)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>MODULE_01 · Structure-Preserving Forecasting</h3>
-      <p><code>STATUS: ACTIVE</code> · <code>TRACK: TIME SERIES</code></p>
-      <p>Exploring models that preserve trends, periodicity, power spectral density, and autocorrelation — not prediction error alone.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>MODULE_02 · RL for Wireless Systems</h3>
-      <p><code>STATUS: ACTIVE</code> · <code>TRACK: DECISION INTELLIGENCE</code></p>
-      <p>Studying online and offline reinforcement learning for intelligent channel access and wireless coexistence.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>MODULE_03 · Generative AI for E-commerce</h3>
-      <p><code>STATUS: EXPLORING</code> · <code>TRACK: VIDEO GENERATION</code></p>
-      <p>Investigating temporal consistency and controllability in AI-generated product videos.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>MODULE_04 · Embodied & Autonomous AI</h3>
-      <p><code>STATUS: EXPLORING</code> · <code>TRACK: AUTONOMOUS SYSTEMS</code></p>
-      <p>Exploring systems that combine perception, reasoning, decision-making, and physical execution.</p>
-    </td>
-  </tr>
-</table>
+### Detail Drift
 
-## 04 // TOOLCHAIN
+How long does a product label stay legible and faithful to its reference as a generated video unfolds? This research plan outlines how to track changes in text, logos, and texture, and how to test whether a clean reference can restore detail.
 
-**LANGUAGES**
+[Read the research plan](https://github.com/Kitho-Lee/detail-drift)
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0B1020?style=for-the-badge&logo=python&logoColor=7DD3FC" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0B1020?style=for-the-badge&logo=cplusplus&logoColor=7DD3FC" alt="C++" />
-  <img src="https://img.shields.io/badge/MATLAB-0B1020?style=for-the-badge&logo=mathworks&logoColor=7DD3FC" alt="MATLAB" />
-  <img src="https://img.shields.io/badge/SQL-0B1020?style=for-the-badge&logo=postgresql&logoColor=7DD3FC" alt="SQL" />
-</p>
+### Beyond the Timetable
 
-**AI / MACHINE LEARNING**
+An interactive welcome for new lecturers, built with HRM D1 Group 12. Follow Maya through her first week and try to book a meeting without displacing her teaching or preparation time.
 
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-0B1020?style=for-the-badge&logo=pytorch&logoColor=7DD3FC" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Transformers-0B1020?style=for-the-badge&logo=huggingface&logoColor=7DD3FC" alt="Transformers" />
-  <img src="https://img.shields.io/badge/Reinforcement_Learning-0B1020?style=for-the-badge&logoColor=7DD3FC" alt="Reinforcement Learning" />
-  <img src="https://img.shields.io/badge/Time_Series-0B1020?style=for-the-badge&logoColor=7DD3FC" alt="Time Series" />
-  <img src="https://img.shields.io/badge/Generative_AI-0B1020?style=for-the-badge&logo=openai&logoColor=A78BFA" alt="Generative AI" />
-</p>
-
-**RESEARCH / ENGINEERING**
-
-`ns-3` · `Optimization` · `Signal Processing` · `Computer Networks`
-
-**CURRENTLY EXPLORING**
-
-`MLX` · `LoRA` · `Local LLMs` · `AI Agents`
-
-## 05 // RESEARCH PRINCIPLE
-
-> ### `CORE_AXIOM`
->
-> **Low error does not necessarily mean a model truly understands the structure of the data.**
-
-I'm interested in AI systems that are not only accurate, but also **robust, interpretable, structurally consistent, and deployable in the real world**.
-
-## 06 // BUILD MODE
-
-<table>
-  <tr>
-    <td width="33%" align="center"><b>RESEARCH</b><br /><sub>Find the structure.</sub></td>
-    <td width="33%" align="center"><b>ENGINEERING</b><br /><sub>Build the system.</sub></td>
-    <td width="33%" align="center"><b>ENTREPRENEURSHIP</b><br /><sub>Create real-world value.</sub></td>
-  </tr>
-</table>
-
-I enjoy turning technical ideas into practical products. The most interesting intelligent systems appear when **research meets constraints, engineering meets scale, and ideas meet people**.
-
-```text
-IDEA ──► MODEL ──► SYSTEM ──► IMPACT
-```
-
-## 07 // TELEMETRY
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kitho-Lee&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kitho-Lee&theme=github_dark" />
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kitho-Lee&theme=github_dark" alt="GitHub profile activity summary" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kitho-Lee&hide_border=true&background=0B1020&ring=38BDF8&fire=A78BFA&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Kitho-Lee&hide_border=true&background=0B1020&ring=38BDF8&fire=A78BFA&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" />
-    <img src="https://streak-stats.demolab.com?user=Kitho-Lee&hide_border=true&background=0B1020&ring=38BDF8&fire=A78BFA&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
-  </picture>
-</div>
-
-## 08 // LINK
-
-<div align="center">
-  <a href="https://github.com/Kitho-Lee">
-    <img src="https://img.shields.io/badge/GitHub-Kitho--Lee-0B1020?style=for-the-badge&logo=github&logoColor=7DD3FC" alt="GitHub profile" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=38BDF8" width="100%" alt="Cyan divider" />
-  <sub><b>// BUILD THINGS · UNDERSTAND SYSTEMS · KEEP MOVING FORWARD //</b></sub>
-</div>
+[Try the timetable](https://kitho-lee.github.io/beyond-the-timetable/#timetable) · [View the project](https://github.com/Kitho-Lee/beyond-the-timetable)

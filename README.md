@@ -1,6 +1,7 @@
 <img src="./assets/ink-tech-ai-header-final-1200.png" width="100%" alt="Kitho Lee. An ink-wash mountain landscape." />
 
-**Jiehao Li** · Undergraduate at Macau University of Science and Technology
+**Jiehao Li** · Undergraduate at Macau University of Science and Technology<br>
+National University of Singapore (NUS) · Class of 2027
 
 I study sequential inference and probabilistic forecasting. With my team, I also investigate the details that go missing in generated video.
 

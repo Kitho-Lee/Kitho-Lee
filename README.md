@@ -1,4 +1,4 @@
-<img src="./assets/ink-tech-ai-header-final-1200.png" width="100%" alt="Kitho Lee. An ink-wash mountain landscape." />
+<img src="./docs/assets/banner-must-nus-b3a8cc77.png" width="100%" alt="Kitho Lee. Macau University of Science and Technology and National University of Singapore." />
 
 **Jiehao Li**<br>
 Undergraduate, Faculty of Innovation Engineering (FIE), Macau University of Science and Technology<br>
